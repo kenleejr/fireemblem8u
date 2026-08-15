@@ -429,6 +429,8 @@ __pycache__/
 # Distribution / packaging
 .Python
 build/
+!tools/banim-studio/build/
+!tools/banim-studio/build/*.ts
 develop-eggs/
 downloads/
 eggs/

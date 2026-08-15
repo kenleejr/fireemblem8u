@@ -9,6 +9,7 @@
 #include "efxbattle.h"
 #include "banim_data.h"
 #include "constants/classes.h"
+#include "constants/characters.h"
 
 CONST_DATA AnimScr BanimScr_DefaultAnim[] = {
     ANIMSCR_FRAME(1, NULL, 0x57F0),
@@ -155,11 +156,104 @@ void EkrChienCHRMain(struct ProcEkrChienCHR * proc)
     Proc_Break(proc);
 }
 
+static struct BattleAnim sBanimNickMercenary = {
+    "nick_merm",
+    &banim_nick_merm_sw1_modes_bin,
+    &banim_nick_merm_sw1_motion_o,
+    &banim_nick_merm_sw1_oam_r_bin,
+    &banim_nick_merm_sw1_oam_l_bin,
+    &banim_merm_sw1_agbpal,
+};
+
+static struct BattleAnim sBanimAshenKnight = {
+    "ashen",
+    &banim_ashen_sw1_modes_bin,
+    &banim_ashen_sw1_motion_o,
+    &banim_ashen_sw1_oam_r_bin,
+    &banim_ashen_sw1_oam_l_bin,
+    &banim_bram_sw1_agbpal,
+};
+
+static struct BattleAnim sBanimEarthBender = {
+    "earth",
+    &banim_earth_at1_modes_bin,
+    &banim_earth_at1_motion_o,
+    &banim_earth_at1_oam_r_bin,
+    &banim_earth_at1_oam_l_bin,
+    &banim_bram_sw1_agbpal,
+};
+
+static struct BattleUnit * GetBattleUnitForPosition(int pos)
+{
+    if (pos == EKR_POS_L)
+        return gpEkrBattleUnitLeft;
+
+    return gpEkrBattleUnitRight;
+}
+
+static struct BattleAnim * GetCustomBattleAnimation(int bid, int pos)
+{
+    struct BattleUnit * bu = GetBattleUnitForPosition(pos);
+
+    if (bu == NULL || bu->unit.pCharacterData == NULL)
+        return &banim_data[bid];
+
+    if (bu->unit.pCharacterData->number == CHARACTER_NICK && bid == 0xA)
+        return &sBanimNickMercenary;
+
+    if (bu->unit.pCharacterData->number == CHARACTER_ASHEN)
+        return &sBanimAshenKnight;
+
+    if (bu->unit.pCharacterData->number == CHARACTER_TOPH)
+        return &sBanimEarthBender;
+
+    return &banim_data[bid];
+}
+
+static const void * GetCustomBattleSheet(struct Anim * anim)
+{
+    const void * sheet = anim->pImgSheet;
+    struct BattleUnit * bu;
+    int pid;
+
+    bu = GetBattleUnitForPosition(GetAnimPosition(anim));
+
+    if (bu == NULL || bu->unit.pCharacterData == NULL)
+        return sheet;
+
+    pid = bu->unit.pCharacterData->number;
+
+    if (pid == CHARACTER_NICK) {
+        if (sheet == &banim_merm_sw1_sheet_0)
+            return &banim_nick_merm_sw1_sheet_0;
+        if (sheet == &banim_merm_sw1_sheet_1)
+            return &banim_nick_merm_sw1_sheet_1;
+        if (sheet == &banim_merm_sw1_sheet_2)
+            return &banim_nick_merm_sw1_sheet_2;
+    }
+
+    if (pid == CHARACTER_KREB) {
+        if (sheet == &banim_myrm_sw1_sheet_0)
+            return &banim_kreb_myrm_sw1_sheet_0;
+        if (sheet == &banim_myrm_sw1_sheet_1)
+            return &banim_kreb_myrm_sw1_sheet_1;
+        if (sheet == &banim_myrm_sw1_sheet_2)
+            return &banim_kreb_myrm_sw1_sheet_2;
+        if (sheet == &banim_myrm_sw1_sheet_3)
+            return &banim_kreb_myrm_sw1_sheet_3;
+    }
+
+    return sheet;
+}
+
 void RegisterAISSheetGraphics(struct Anim * anim)
 {
+    const void * sheet;
     void *mmap;
+
+    sheet = GetCustomBattleSheet(anim);
     mmap = (void *)0x06010000 + (anim->oam2Base & 0x3FF) * 0x20;
-    LZ77UnCompWram(anim->pImgSheet, anim->pImgSheetBuf);
+    LZ77UnCompWram(sheet, anim->pImgSheetBuf);
     RegisterDataMove(anim->pImgSheetBuf, mmap, 0x2000);
 }
 
@@ -207,6 +301,7 @@ void UpdateBanimFrame(void)
 {
     int val1;
     int bid, bid_pal, chara_pal;
+    struct BattleAnim * active_banim;
     struct BattleAnimCharaPal * cbapt = character_battle_animation_palette_table;
     struct BattleAnim * banim = banim_data;
 
@@ -219,8 +314,9 @@ void UpdateBanimFrame(void)
         bid_pal = gBanimFactionPal[EKR_POS_L];
         chara_pal = gBanimUniquePal[EKR_POS_L];
 
-        LZ77UnCompWram(banim[bid].script, gBanimScrLeft);
-        gpBanimModesLeft = banim[bid].modes;
+        active_banim = GetCustomBattleAnimation(bid, EKR_POS_L);
+        LZ77UnCompWram(active_banim->script, gBanimScrLeft);
+        gpBanimModesLeft = active_banim->modes;
         LZ77UnCompWram(banim[GetBanimPalette(bid, 0)].pal, gBanimPaletteLeft);
 
         if (chara_pal != -1) {
@@ -240,7 +336,7 @@ void UpdateBanimFrame(void)
             EfxPalModifyPetrifyEffect(gPaletteBuffer, (int)PAL_OBJ(0x8), 0x1);
 
         EnablePaletteSync();
-        LZ77UnCompWram(banim[bid].oam_l, gBanimOaml);
+        LZ77UnCompWram(active_banim->oam_l, gBanimOaml);
         gBanimOaml[0x57F0 / 4] = 1;
     }
 
@@ -249,8 +345,9 @@ void UpdateBanimFrame(void)
         bid_pal = gBanimFactionPal[EKR_POS_R];
         chara_pal = gBanimUniquePal[EKR_POS_R];
 
-        LZ77UnCompWram(banim[bid].script, gBanimScrRight);
-        gpBanimModesRight = banim[bid].modes;
+        active_banim = GetCustomBattleAnimation(bid, EKR_POS_R);
+        LZ77UnCompWram(active_banim->script, gBanimScrRight);
+        gpBanimModesRight = active_banim->modes;
         LZ77UnCompWram(banim[GetBanimPalette(bid, 1)].pal, gBanimPaletteRight);
 
         if (chara_pal != -1) {
@@ -263,7 +360,7 @@ void UpdateBanimFrame(void)
         CpuFastCopy(gBanimTriAtkPalettes[1], PAL_OBJ(0xA), 0x20);
 
         EnablePaletteSync();
-        LZ77UnCompWram(banim[bid].oam_r, gBanimOamr2);
+        LZ77UnCompWram(active_banim->oam_r, gBanimOamr2);
         gBanimOamr2[0x57F0 / 4] = 1;
     }
 

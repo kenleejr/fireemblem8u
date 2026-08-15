@@ -7,6 +7,7 @@
 #include "EAstdlib.h"
 #include "constants/characters.h"
 #include "constants/backgrounds.h"
+#include "constants/msg.h"
 #include "constants/songs.h"
 
 CONST_DATA EventListScr EventScr_Ch1_BeginningScene[] = {
@@ -88,7 +89,9 @@ CONST_DATA EventListScr EventScr_Ch1_BeginningScene[] = {
     Text_BG(BG_INTERIOR_BLACK, 0x92C)
     REMA
 
-    LOAD2(1, UnitDef_Event_Ch1Ally)
+    // LOAD2 marks newly created blue units as cutscene-only. LOAD1 keeps
+    // Nick, Cody, and Kreb in the player roster after this scene ends.
+    LOAD1(1, UnitDef_Event_Ch1Ally)
     ENUN
 
     FlashCursor(CHARACTER_EIRIKA, 60)
@@ -130,6 +133,13 @@ CONST_DATA EventListScr EventScr_Ch1_Turn1Enemy[] = {
 
 CONST_DATA EventListScr EventScr_Ch1_Turn_AllyReinforceArrive[] = {
     MUSC(SONG_54)
+
+    // The unknown Ashen Knight enters from the lower-left after the first turn.
+    LOAD1(1, UnitDef_Event_Ch1AshenArrival)
+    ENUN
+    FlashCursor(CHARACTER_ASHEN, 60)
+    Text(MSG_D58)
+
     LOAD1(1, UnitDef_Event_Ch1AllyReinforce)
     ENUN
     FlashCursor(CHARACTER_FRANZ, 60)

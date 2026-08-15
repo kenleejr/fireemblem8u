@@ -48,6 +48,11 @@ enum {
     CHARACTER_FADO_CC      = 0x2A,
     CHARACTER_ISMAIRE_CC   = 0x2B,
     CHARACTER_HAYDEN_CC    = 0x2C,
+    CHARACTER_NICK         = 0x2D,
+    CHARACTER_CODY         = 0x2E,
+    CHARACTER_KREB         = 0x2F,
+    CHARACTER_ASHEN        = 0x30,
+    CHARACTER_TOPH         = 0x31,
 
     // Summoned Characters
     CHARACTER_SUMMON_LYON  = 0x3B,

@@ -818,7 +818,6 @@ void UpdateMuStepSounds(struct MuProc * proc)
             scr = MuSoundScr_Myrrh;
             break;
 
-        case CLASS_FALLEN_PRINCE:
         case CLASS_FALLEN_PEER:
             return; // no sounds
 

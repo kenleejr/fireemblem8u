@@ -105,8 +105,8 @@ UnitIconWait unit_icon_wait_table[] = {
 	{2, UNIT_ICON_SIZE_16x32, unit_icon_wait_Queen_sheet}, // 99
 	{2, UNIT_ICON_SIZE_16x16, unit_icon_wait_Prince_sheet}, // 100
 	{2, UNIT_ICON_SIZE_16x16, unit_icon_wait_Queen_2_sheet}, // 101
-	{0, UNIT_ICON_SIZE_16x16, unit_icon_wait_Unk77_sheet}, // 102
-	{2, UNIT_ICON_SIZE_16x16, unit_icon_wait_Fallen_Prince_sheet}, // 103
+	{3, UNIT_ICON_SIZE_16x32, unit_icon_wait_Unk77_sheet}, // 102: Ashen Knight
+	{2, UNIT_ICON_SIZE_16x16, unit_icon_wait_Fallen_Prince_sheet}, // 103: Earth Bender
 	{2, UNIT_ICON_SIZE_16x32, unit_icon_wait_Tent_sheet}, // 104
 	{2, UNIT_ICON_SIZE_16x32, unit_icon_wait_Pontifex_sheet}, // 105
 	{0, UNIT_ICON_SIZE_16x16, unit_icon_wait_Fallen_Peer_sheet} // 106

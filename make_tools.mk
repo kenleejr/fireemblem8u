@@ -1,7 +1,7 @@
 
 MAKEFLAGS += --no-print-directory
 
-TOOLDIRS := $(filter-out tools/agbcc,$(wildcard tools/*))
+TOOLDIRS := $(filter-out tools/agbcc tools/banim-studio,$(wildcard tools/*))
 
 .PHONY: all $(TOOLDIRS) clean
 

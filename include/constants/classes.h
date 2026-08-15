@@ -122,8 +122,8 @@ enum {
     CLASS_QUEEN               = 0x74,
     CLASS_PRINCE              = 0x75,
     CLASS_QUEEN_2             = 0x76,
-    CLASS_UNK77               = 0x77, // TODO: figure out
-    CLASS_FALLEN_PRINCE       = 0x78,
+    CLASS_ASHEN_KNIGHT        = 0x77,
+    CLASS_EARTH_BENDER        = 0x78,
     CLASS_TENT                = 0x79,
     CLASS_PONTIFEX            = 0x7A,
     CLASS_FALLEN_PEER         = 0x7B,

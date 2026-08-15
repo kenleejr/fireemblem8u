@@ -949,6 +949,7 @@ extern CONST_DATA struct UnitDefinition UnitDef_Event_PrologueEscapees[];
 extern CONST_DATA struct UnitDefinition UnitDef_Event_PrologueValterGroup[];
 extern CONST_DATA struct UnitDefinition UnitDef_Event_Ch1Ally[];
 extern CONST_DATA struct UnitDefinition UnitDef_Event_Ch1Enemy[];
+extern CONST_DATA struct UnitDefinition UnitDef_Event_Ch1AshenArrival[];
 extern CONST_DATA struct UnitDefinition UnitDef_Event_Ch1AllyReinforce[];
 extern CONST_DATA struct UnitDefinition UnitDef_Event_Ch1EnemyReinforce[];
 extern CONST_DATA struct UnitDefinition UnitDef_Event_Ch1NPC[];

@@ -3407,7 +3407,26 @@
 #define MSG_D49 0x0D49
 #define MSG_D4A 0x0D4A
 #define MSG_D4B 0x0D4B
+#define MSG_D4C 0x0D4C
+#define MSG_D4D 0x0D4D
+#define MSG_D4E 0x0D4E
+#define MSG_D4F 0x0D4F
+#define MSG_D50 0x0D50
+#define MSG_D51 0x0D51
+#define MSG_D52 0x0D52
+#define MSG_D53 0x0D53
+#define MSG_D54 0x0D54
+#define MSG_D55 0x0D55
+#define MSG_D56 0x0D56
+#define MSG_D57 0x0D57
+#define MSG_D58 0x0D58
+#define MSG_D59 0x0D59
+#define MSG_D5A 0x0D5A
+#define MSG_D5B 0x0D5B
+#define MSG_D5C 0x0D5C
+#define MSG_D5D 0x0D5D
+#define MSG_D5E 0x0D5E
 
-#define MSG_COUNT 0x0D4C
+#define MSG_COUNT 0x0D5F
 
 #endif /* MSG_H */

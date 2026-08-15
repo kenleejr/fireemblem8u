@@ -49,6 +49,21 @@ CONST_DATA u8 gPromoJidLut[][2] = {
 };
 
 CONST_DATA u8 gAnimCharaPalConfig[0x100][7] = {
+    [CHARACTER_NICK - 1] = {
+        [1] = CLASS_MERCENARY,
+    },
+    [CHARACTER_CODY - 1] = {
+        [1] = CLASS_CAVALIER,
+    },
+    [CHARACTER_KREB - 1] = {
+        [1] = CLASS_MYRMIDON,
+    },
+    [CHARACTER_ASHEN - 1] = {
+        [1] = CLASS_ASHEN_KNIGHT,
+    },
+    [CHARACTER_TOPH - 1] = {
+        [1] = CLASS_EARTH_BENDER,
+    },
     [CHARACTER_EIRIKA - 1] = {
         [1] = CLASS_EIRIKA_LORD,
         [3] = CLASS_EIRIKA_MASTER_LORD
@@ -320,6 +335,21 @@ CONST_DATA u8 gAnimCharaPalConfigUnused[0x100][7] = {0};
 
  CONST_DATA u8 gAnimCharaPalIt[0x100][7] = {
     /* Data is index in character_battle_animation_palette_table */
+    [CHARACTER_NICK - 1] = {
+        [1] = 0x6D,
+    },
+    [CHARACTER_CODY - 1] = {
+        [1] = 0x6E,
+    },
+    [CHARACTER_KREB - 1] = {
+        [1] = 0x6F,
+    },
+    [CHARACTER_ASHEN - 1] = {
+        [1] = 0x70,
+    },
+    [CHARACTER_TOPH - 1] = {
+        [1] = 0x71,
+    },
     [CHARACTER_EIRIKA - 1] = {
         [1] = 0,
         [3] = 0

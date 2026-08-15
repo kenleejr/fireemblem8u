@@ -114,6 +114,11 @@ struct BattleAnimCharaPal character_battle_animation_palette_table[] = {
 	{"geb", banim_pal_geb}, // 105
 	{"pab", banim_pal_pab}, // 106
 	{"cet", banim_pal_cet}, // 107
+	{"nic", banim_pal_nick}, // 108
+	{"cod", banim_pal_cody}, // 109
+	{"kre", banim_pal_kreb}, // 110
+	{"ash", banim_pal_ashen}, // 111
+	{"top", banim_pal_toph}, // 112
 };
 
 __attribute__((section(".data.banim_pal_head")))
@@ -126,5 +131,5 @@ DataBlockHead banim_pal_head = {
 //    (int)_banim_pal_size & 0xFFFFFF
 //    (int)(unsigned short)_banim_pal_size
 //    FIXME update block size automatically, not hardcoded
-    0x32E0
+    0x3428
 };

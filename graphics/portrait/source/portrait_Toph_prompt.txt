@@ -1,0 +1,18 @@
+Built-in ImageGen edit/reference mode.
+Reference: graphics/banim/source/earth_bender/concept_toph.png
+
+Create a single Fire Emblem GBA-style character portrait source image of Toph,
+the young Earth Bender shown in the supplied concept sheet. Head-and-shoulders/
+bust only, 3/4 view facing toward screen-right, confident mischievous
+expression with a slight smirk, eyes visibly pale/closed-looking to suggest
+blindness, black hair with the distinctive rounded green-and-cream headband
+ornaments, child proportions, green and cream Earth Kingdom martial-arts
+clothing with restrained gold trim. Match the readable pixel-art portrait
+language of Game Boy Advance tactical RPG portraits: crisp clustered pixels,
+bold dark outline, clean cel-shaded ramps, large readable facial features, no
+antialias blur, no painterly texture, no text, no frame, no props, no rocks, no
+hands covering face. Use a perfectly flat vivid magenta chroma-key background
+(#ff00ff) with no shadow or halo. Center the bust with comfortable padding;
+shoulders fill the lower third. Square 1024x1024 source suitable for later
+reduction to a 96x80 indexed portrait. Preserve the concept character identity
+and palette while simplifying detail for robust downsampling.

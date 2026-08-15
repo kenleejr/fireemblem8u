@@ -100,6 +100,13 @@ CONST_DATA struct REDA REDA_Ch1_Gilliam[] = {
         .b = 0xffff,
     },
 };
+CONST_DATA struct REDA REDA_Ch1_Ashen[] = {
+    {
+        .x = 1,
+        .y = 9,
+        .b = 0xffff,
+    },
+};
 CONST_DATA struct REDA REDA_Ch1_7[] = {
     {
         .x = 13,
@@ -176,6 +183,58 @@ CONST_DATA struct UnitDefinition UnitDef_Event_Ch1Ally[] = {
         .items = {
             ITEM_SWORD_STEEL,
             ITEM_LANCE_SILVER,
+            ITEM_VULNERARY,
+        },
+    },
+    {
+        .charIndex = CHARACTER_NICK,
+        .classIndex = CLASS_MERCENARY,
+        .leaderCharIndex = CHARACTER_EIRIKA,
+        .allegiance = FACTION_ID_BLUE,
+        .level = 1,
+        .xPosition = 11,
+        .yPosition = 9,
+        .items = {
+            ITEM_SWORD_IRON,
+            ITEM_VULNERARY,
+        },
+    },
+    {
+        .charIndex = CHARACTER_CODY,
+        .classIndex = CLASS_CAVALIER,
+        .leaderCharIndex = CHARACTER_EIRIKA,
+        .allegiance = FACTION_ID_BLUE,
+        .level = 1,
+        .xPosition = 12,
+        .yPosition = 8,
+        .items = {
+            ITEM_LANCE_IRON,
+            ITEM_VULNERARY,
+        },
+    },
+    {
+        .charIndex = CHARACTER_KREB,
+        .classIndex = CLASS_MYRMIDON,
+        .leaderCharIndex = CHARACTER_EIRIKA,
+        .allegiance = FACTION_ID_BLUE,
+        .level = 1,
+        .xPosition = 11,
+        .yPosition = 8,
+        .items = {
+            ITEM_SWORD_IRON,
+            ITEM_VULNERARY,
+        },
+    },
+    {
+        .charIndex = CHARACTER_TOPH,
+        .classIndex = CLASS_EARTH_BENDER,
+        .leaderCharIndex = CHARACTER_EIRIKA,
+        .allegiance = FACTION_ID_BLUE,
+        .level = 1,
+        .xPosition = 10,
+        .yPosition = 9,
+        .items = {
+            ITEM_ROCK_KICK,
             ITEM_VULNERARY,
         },
     },
@@ -294,6 +353,26 @@ CONST_DATA struct UnitDefinition UnitDef_Event_Ch1Enemy[] = {
             ITEM_AXE_IRON,
         },
         .ai = {0x0, 0x12, 0x1, 0x0},
+    },
+    { 0 },
+};
+
+// Custom Turn 2 arrival from the lower-left edge.
+CONST_DATA struct UnitDefinition UnitDef_Event_Ch1AshenArrival[] = {
+    {
+        .charIndex = CHARACTER_ASHEN,
+        .classIndex = CLASS_ASHEN_KNIGHT,
+        .leaderCharIndex = CHARACTER_EIRIKA,
+        .allegiance = FACTION_ID_GREEN,
+        .level = 20,
+        .xPosition = 0,
+        .yPosition = 9,
+        .redaCount = 1,
+        .redas = REDA_Ch1_Ashen,
+        .items = {
+            ITEM_SWORD_GREATSWORD,
+        },
+        .ai = {0x0, 0x0, 0x0, 0x0},
     },
     { 0 },
 };

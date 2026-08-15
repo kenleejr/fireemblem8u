@@ -12,6 +12,7 @@
 #include "bmtrick.h"
 
 #include "cp_script.h"
+#include "constants/characters.h"
 
 enum ScriptKind {
     AI_SCRIPT_AI1,
@@ -260,6 +261,14 @@ void AiScriptCmd_03_Goto(u8* pc) {
 
 //! FE8U = 0x0803C818
 s8 AiIsUnitEnemy(struct Unit* unit) {
+
+    // Ashen is a roaming NPC who considers every other deployed unit a valid
+    // target. This keeps him free of the visible Berserk status while letting
+    // the stock attack and move-towards-enemy scripts choose the nearest unit
+    // from either the player or enemy faction.
+    if (gActiveUnit->pCharacterData->number == CHARACTER_ASHEN) {
+        return unit != gActiveUnit;
+    }
 
     if (AreUnitsAllied(gActiveUnit->index, unit->index)) {
         return 0;

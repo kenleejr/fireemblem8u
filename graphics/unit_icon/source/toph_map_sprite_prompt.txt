@@ -1,0 +1,27 @@
+Built-in ImageGen edit/reference mode.
+Reference: graphics/banim/source/earth_bender/concept_toph.png
+
+Create a clean 4-column by 3-row orthographic pixel-art sprite reference sheet
+for Toph, the child Earth Bender in the supplied concept. This will be reduced
+into a one-tile Fire Emblem GBA map sprite, so use a compact chibi tactical-RPG
+silhouette, visibly smaller/shorter than an adult, about 42 source pixels tall
+within each cell, strong black outline, crisp pixel clusters, no antialiasing,
+and exactly the same body size/proportions/outfit in all 12 cells. Flat vivid
+green chroma-key background (#00ff00), no shadows, no labels, no grid lines, no
+scenery, no rocks, no effects.
+
+Columns in exact order: FRONT, LEFT-FACING profile, RIGHT-FACING profile, BACK.
+Rows in exact order: IDLE, WALK STEP A, WALK STEP B. Each pose must stay centered
+within its own equal-size cell and keep feet on an identical baseline. The left
+and right profiles must genuinely face their direction. Animate only a modest
+walking step and arm swing; no attack poses.
+
+Character details: young blind Earth Kingdom martial artist; black hair in a
+compact bun; green-and-cream rounded headband ornaments; green tunic/tabard with
+cream loose trousers, dark green belt and wrist/ankle wraps, bare feet; no
+weapon. Use a restrained shared 12-15 color palette across the entire sheet:
+deep outline, black/charcoal hair, forest/olive green clothing, warm cream
+trousers, tan skin, muted gold trim. Preserve her confident grounded posture
+and child proportions from the concept while simplifying all fine details for
+a readable 16x16 final map icon. Wide 4:3 sheet, consistent poses, no duplicated
+or missing cells.

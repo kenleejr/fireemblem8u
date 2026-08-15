@@ -1,0 +1,34 @@
+{
+  "character": "Ashen",
+  "title": "Ashen Knight",
+  "canvas": [96, 64],
+  "baseline": 61,
+  "poses": [
+    "idle",
+    "ready",
+    "step",
+    "windup",
+    "overhead",
+    "downswing",
+    "impact",
+    "rise",
+    "follow_through",
+    "settle",
+    "recover"
+  ],
+  "normal_attack": [
+    { "id": "idle_start", "pose": "idle", "ticks": 2, "x": 0, "annotation": "Idle" },
+    { "id": "ready", "pose": "ready", "ticks": 3, "x": -3, "annotation": "Ready / anticipation" },
+    { "id": "step_1", "pose": "step", "ticks": 2, "x": -8, "annotation": "Forward step" },
+    { "id": "step_2", "pose": "step", "ticks": 2, "x": -14, "annotation": "Forward step" },
+    { "id": "windup", "pose": "windup", "ticks": 4, "x": -18, "annotation": "Windup" },
+    { "id": "overhead", "pose": "overhead", "ticks": 2, "x": -22, "annotation": "Overhead hold" },
+    { "id": "downswing", "pose": "downswing", "ticks": 2, "x": -28, "annotation": "Fast downswing" },
+    { "id": "impact", "pose": "impact", "ticks": 4, "x": -34, "annotation": "Impact and hit pause" },
+    { "id": "rise", "pose": "rise", "ticks": 3, "x": -32, "annotation": "Rebound" },
+    { "id": "follow_through", "pose": "follow_through", "ticks": 4, "x": -30, "annotation": "Follow-through" },
+    { "id": "settle", "pose": "settle", "ticks": 4, "x": -20, "annotation": "Settle backward" },
+    { "id": "recover", "pose": "recover", "ticks": 5, "x": -10, "annotation": "Recovery" },
+    { "id": "idle_end", "pose": "idle", "ticks": 3, "x": 0, "annotation": "Return to idle" }
+  ]
+}

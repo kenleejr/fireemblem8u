@@ -40257,3 +40257,69 @@ I, too, shall search for a new path.[A][CR][LF]
 [ToggleSmile]A path that guides me to realizing the[LF]
 dreams Prince Lyon once held so dear.[.][A][X]
 
+## MSG_D4C
+Nick[X]
+
+## MSG_D4D
+An experienced mercenary with a stern[LF]
+face and a steady hand.[X]
+
+## MSG_D4E
+Cody[X]
+
+## MSG_D4F
+A cavalier with an easy smile and a[LF]
+talent for swift charges.[X]
+
+## MSG_D50
+Kreb[X]
+
+## MSG_D51
+A disciplined myrmidon who favors[LF]
+speed over armor.[X]
+
+## MSG_D52
+????[X]
+
+## MSG_D53
+The Ashen Knight. A scorched warrior[LF]
+whose heavy blade lands like thunder.[X]
+
+## MSG_D54
+Ashen Knight[X]
+
+## MSG_D55
+A scorched knight who wields swords[LF]
+and axes with crushing force.[X]
+
+## MSG_D56
+Greatsword[X]
+
+## MSG_D57
+A massive blade stronger than silver.[LF]
+Heavy, accurate, and brutally sharp.[X]
+
+## MSG_D58
+[OpenMidLeft][LoadFace][FID_Ashen]
+[OpenMidLeft]Who are these jabronies?[A][X]
+
+## MSG_D59
+Toph[X]
+
+## MSG_D5A
+A blind earthbender who reads the world[LF]
+through every tremor beneath her feet.[X]
+
+## MSG_D5B
+Earth Bender[X]
+
+## MSG_D5C
+A grounded martial artist who launches[LF]
+stone with powerful kicks.[X]
+
+## MSG_D5D
+Rock Kick[X]
+
+## MSG_D5E
+Stomps up a boulder, then kicks it at[LF]
+an enemy. Physical; range 1-2.[X]

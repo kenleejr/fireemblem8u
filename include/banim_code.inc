@@ -247,6 +247,12 @@
     .word 0x85000020
 .endm
 
+@ Rock/earth impact. Uses the same heavy sample as Durandal, but a distinct
+@ semantic name lets original earth animations receive the correct Studio cue.
+.macro banim_code_sound_earth_impact
+    .word 0x85000020
+.endm
+
 @ Play short sword swinging SFE（リンロードの剣を振る音）
 .macro banim_code_sound_201
     .word 0x85000022
@@ -769,4 +775,3 @@
 .endm
 
 @ TODO alias for sound after dumping all battle animation scipts
-

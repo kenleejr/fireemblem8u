@@ -219,8 +219,8 @@ enum {
     ITEM_BLACKGEM          = 0xBA,
     ITEM_GOLDGEM           = 0xBB,
 
-    ITEM_UNK_BC            = 0xBC,
-    ITEM_UNK_BD            = 0xBD,
+    ITEM_SWORD_GREATSWORD  = 0xBC,
+    ITEM_ROCK_KICK         = 0xBD,
     ITEM_UNK_BE            = 0xBE,
     ITEM_UNK_BF            = 0xBF,
     ITEM_UNK_C0            = 0xC0,

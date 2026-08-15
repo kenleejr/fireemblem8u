@@ -177,4 +177,9 @@ struct FaceData CONST_DATA portrait_data[] =
 	{0, 0, portrait_Demon_King_palette, 0, portrait_Demon_King_card, 0, 0, 0, 0, FACE_BLINK_NORMAL}, // 169
 	{portrait_Mystery_faded_tileset, portrait_Mystery_faded_chibi, portrait_Mystery_faded_palette, portrait_Mystery_faded_mouth, 0, 2, 5, 3, 3, FACE_BLINK_NORMAL}, // 170
 	{portrait_Mystery_1_tileset, portrait_Mystery_1_chibi, portrait_Mystery_1_palette, portrait_Mystery_1_mouth, 0, 2, 5, 3, 3, FACE_BLINK_NORMAL}, // 171
+	{portrait_Nick_tileset, portrait_Nick_chibi, portrait_Nick_palette, portrait_Nick_mouth, 0, 4, 5, 4, 3, FACE_BLINK_NORMAL}, // 172
+	{portrait_Cody_tileset, portrait_Cody_chibi, portrait_Cody_palette, portrait_Cody_mouth, 0, 4, 5, 4, 3, FACE_BLINK_NORMAL}, // 173
+	{portrait_Kreb_tileset, portrait_Kreb_chibi, portrait_Kreb_palette, portrait_Kreb_mouth, 0, 4, 5, 4, 3, FACE_BLINK_NORMAL}, // 174
+	{portrait_Ashen_tileset, portrait_Ashen_chibi, portrait_Ashen_palette, portrait_Ashen_mouth, 0, 4, 5, 4, 3, FACE_BLINK_NORMAL}, // 175
+	{portrait_Toph_tileset, portrait_Toph_chibi, portrait_Toph_palette, portrait_Toph_mouth, 0, 4, 5, 4, 3, FACE_BLINK_NORMAL}, // 176
 };

@@ -1,6 +1,7 @@
 #include "global.h"
 #include "bmitem.h"
 #include "constants/items.h"
+#include "constants/msg.h"
 
 CONST_DATA struct ItemData gItemData[] = {
 	[ITEM_NONE] = {
@@ -2750,24 +2751,39 @@ CONST_DATA struct ItemData gItemData[] = {
 		.costPerUse = 40000,
 		.iconId = 0xc9,
 	},
-	[ITEM_UNK_BC] = {
-		.nameTextId = 0x403,
-		.descTextId = 0x4ab,
-		.number = ITEM_UNK_BC,
+	[ITEM_SWORD_GREATSWORD] = {
+		.nameTextId = MSG_D56,
+		.descTextId = MSG_D57,
+		.number = ITEM_SWORD_GREATSWORD,
 		.weaponType = ITYPE_SWORD,
 		.attributes = IA_WEAPON,
+		.maxUses = 25,
+		.might = 18,
+		.hit = 85,
+		.weight = 12,
+		.crit = 10,
 		.encodedRange = 0x11,
-		.iconId = 0x0,
-		.weaponExp = 1,
+		.costPerUse = 150,
+		.weaponRank = WPN_EXP_A,
+		.iconId = 0x6,
+		.weaponExp = 2,
 	},
-	[ITEM_UNK_BD] = {
-		.nameTextId = 0x403,
-		.descTextId = 0x4ab,
-		.number = ITEM_UNK_BD,
-		.weaponType = ITYPE_AXE,
+	[ITEM_ROCK_KICK] = {
+		.nameTextId = 0xD5D,
+		.descTextId = 0xD5E,
+		.number = ITEM_ROCK_KICK,
+		// Physical damage and rank handling use the sword channel internally.
+		.weaponType = ITYPE_SWORD,
 		.attributes = IA_WEAPON,
-		.encodedRange = 0x11,
-		.iconId = 0x0,
+		.maxUses = 45,
+		.might = 7,
+		.hit = 90,
+		.weight = 3,
+		.crit = 5,
+		.encodedRange = 0x12,
+		.costPerUse = 35,
+		.weaponRank = WPN_EXP_E,
+		.iconId = 0xC0,
 		.weaponExp = 1,
 	},
 	[ITEM_UNK_BE] = {
