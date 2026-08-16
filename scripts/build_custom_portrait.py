@@ -167,7 +167,10 @@ def repair_small_gaps(image: Image.Image) -> Image.Image:
     return repaired
 
 
-def build_shared_palette(images: list[Image.Image]) -> Image.Image:
+def build_shared_palette(
+    images: list[Image.Image],
+    accent_color: tuple[int, int, int] | None = None,
+) -> Image.Image:
     width = max(image.width for image in images)
     height = sum(image.height for image in images)
     combined = Image.new("RGB", (width, height), PORTRAIT_BACKGROUND)
@@ -195,6 +198,22 @@ def build_shared_palette(images: list[Image.Image]) -> Image.Image:
     ordered = [colors[background_index]] + [
         color for i, color in enumerate(colors) if i != background_index
     ]
+    if accent_color is not None and min(
+        sum((color[channel] - accent_color[channel]) ** 2 for channel in range(3))
+        for color in ordered[1:]
+    ) > 32**2:
+        # Median-cut can discard a small but identity-defining accent such as
+        # Aang's blue arrow. Replace the nearest redundant warm tone only when
+        # the requested accent is not already represented.
+        closest_pair = min(
+            (
+                (sum((ordered[i][channel] - ordered[j][channel]) ** 2 for channel in range(3)), j)
+                for i in range(1, len(ordered))
+                for j in range(i + 1, len(ordered))
+            ),
+            key=lambda pair: pair[0],
+        )
+        ordered[closest_pair[1]] = accent_color
 
     palette = Image.new("P", (1, 1))
     flat_palette = [channel for color in ordered for channel in color]
@@ -289,6 +308,10 @@ def main() -> None:
     parser.add_argument("name")
     parser.add_argument("--output-dir", type=Path, default=Path("graphics/portrait"))
     parser.add_argument("--flip", action="store_true")
+    parser.add_argument(
+        "--accent-color",
+        help="reserve one palette entry as R,G,B for a small identity-defining accent",
+    )
     args = parser.parse_args()
 
     source, bounds = keyed_subject(Image.open(args.source))
@@ -297,7 +320,13 @@ def main() -> None:
         (32, 32),
         Image.Resampling.NEAREST,
     )
-    palette = build_shared_palette([main_rgb, chibi_rgb])
+    accent_color = None
+    if args.accent_color:
+        channels = tuple(int(channel) for channel in args.accent_color.split(","))
+        if len(channels) != 3 or any(not 0 <= channel <= 255 for channel in channels):
+            parser.error("--accent-color must be R,G,B with channels from 0 to 255")
+        accent_color = channels
+    palette = build_shared_palette([main_rgb, chibi_rgb], accent_color)
     main = apply_palette(main_rgb, palette)
     chibi = apply_palette(chibi_rgb, palette)
     tileset = pack_tileset(main)

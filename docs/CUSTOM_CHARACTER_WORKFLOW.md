@@ -420,3 +420,21 @@ item, face, map sprite, and standalone battle animation:
 Her displayed level-1 bases are 22 HP, 8 Str, 8 Skl, 5 Spd, 4 Lck, 7 Def,
 and 1 Res. This example is a useful starting point for future original
 characters that need more than a palette swap or an existing class.
+
+## Aang / Air Bender reference implementation
+
+Aang follows the same complete integration path with a close-range effect:
+
+- character slot `0x32`: `CHARACTER_AANG`;
+- class slot `0x79`: `CLASS_AIR_BENDER` (the unused Tent slot);
+- item slot `0xBE`: `ITEM_AIR_SPIRAL`, a physical range-1 technique using the
+  sword rank/damage channel internally;
+- portrait/FID `0xB2` with a reserved palette entry for the blue arrow tattoo;
+- child-sized standing and movement art in the former Tent map-sprite channel;
+- sixteen editable battle poses compiled into eight sheets by
+  `scripts/build_air_bender_animation.py`;
+- character battle palette table index 113; and
+- a blue level-1 Chapter 1 deployment at `(10, 8)`.
+
+His displayed level-1 bases are 20 HP, 6 Str, 8 Skl, 11 Spd, 6 Lck, 3 Def,
+and 5 Res. See `docs/AIR_BENDER_ANIMATION.md` for motion and asset details.

@@ -221,7 +221,7 @@ enum {
 
     ITEM_SWORD_GREATSWORD  = 0xBC,
     ITEM_ROCK_KICK         = 0xBD,
-    ITEM_UNK_BE            = 0xBE,
+    ITEM_AIR_SPIRAL        = 0xBE,
     ITEM_UNK_BF            = 0xBF,
     ITEM_UNK_C0            = 0xC0,
     ITEM_UNK_C1            = 0xC1,

@@ -55,15 +55,47 @@ def extract_pose(source, column, row):
 
 
 def fit_pose(pose):
-    # Toph is a child and should read smaller than FE8's adult infantry while
-    # still occupying one logical map tile.
-    scale = min(14 / pose.width, 15 / pose.height)
+    # Scale the actor rather than the full silhouette. Class-action accents
+    # such as Aang's air crescent or Toph's rock chips must not make the body
+    # shrink in selected frames.
+    foreground = {
+        (x, y)
+        for y in range(pose.height)
+        for x in range(pose.width)
+        if pose.getpixel((x, y))[3] >= 96
+    }
+    components = []
+    while foreground:
+        start = foreground.pop()
+        component = {start}
+        pending = [start]
+        while pending:
+            x, y = pending.pop()
+            for dy in (-1, 0, 1):
+                for dx in (-1, 0, 1):
+                    point = (x + dx, y + dy)
+                    if point in foreground:
+                        foreground.remove(point)
+                        component.add(point)
+                        pending.append(point)
+
+        components.append(component)
+
+    actor = max(components, key=len)
+    actor_left = min(x for x, _y in actor)
+    actor_top = min(y for _x, y in actor)
+    actor_right = max(x for x, _y in actor) + 1
+    actor_bottom = max(y for _x, y in actor) + 1
+    actor_width = actor_right - actor_left
+    actor_height = actor_bottom - actor_top
+    scale = min(15 / actor_width, 16 / actor_height)
     size = (max(1, round(pose.width * scale)), max(1, round(pose.height * scale)))
     pose = pose.resize(size, Image.Resampling.LANCZOS)
 
     canvas = Image.new("RGBA", (FRAME_SIZE, FRAME_SIZE), (0, 0, 0, 0))
-    x = (FRAME_SIZE - pose.width) // 2
-    y = FRAME_SIZE - pose.height - 1
+    actor_center = (actor_left + actor_right) * scale / 2
+    x = round(FRAME_SIZE / 2 - actor_center)
+    y = round(FRAME_SIZE - 1 - actor_bottom * scale)
     canvas.alpha_composite(pose, (x, y))
     return canvas
 
@@ -80,7 +112,10 @@ def to_fe8_palette(image, palette):
                 continue
 
             light = (red + green + blue) / 3
-            is_skin = red > green * 1.12 and red > blue * 1.35 and light > 75
+            # Toph's cream trousers are only slightly warmer than neutral;
+            # require a stronger red bias for skin so the trousers can carry
+            # the same faction-blue ramp as her green tunic.
+            is_skin = red > green * 1.22 and red > blue * 1.42 and light > 75
             is_cream = red > 130 and green > 110 and blue < red * 0.82
             is_gold = red > 120 and green > 80 and blue < 85
             is_clothing = green > red * 0.86 and green > blue * 1.12
@@ -95,17 +130,13 @@ def to_fe8_palette(image, palette):
                 index = 6
             elif is_skin:
                 index = 5
-            elif is_cream and light > 170:
-                index = 14
-            elif is_cream:
-                index = 6
-            elif is_clothing and light > 150:
+            elif (is_clothing or is_cream) and light > 170:
                 index = 10
-            elif is_clothing and light > 100:
+            elif (is_clothing or is_cream) and light > 125:
                 index = 9
-            elif is_clothing and light > 60:
+            elif (is_clothing or is_cream) and light > 75:
                 index = 8
-            elif is_clothing:
+            elif is_clothing or is_cream:
                 index = 7
             elif light < 70:
                 index = 4

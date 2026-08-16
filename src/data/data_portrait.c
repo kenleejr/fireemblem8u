@@ -506,3 +506,7 @@ u8 __attribute__((aligned(4))) portrait_Toph_palette[] = INCBIN_U8("graphics/por
 u8 __attribute__((aligned(4))) portrait_Toph_mouth[] = INCBIN_U8("graphics/portrait/portrait_Toph_mouth.4bpp");
 u8 __attribute__((aligned(4))) portrait_Toph_chibi[] = INCBIN_U8("graphics/portrait/portrait_Toph_chibi.4bpp.lz");
 u8 __attribute__((aligned(4))) portrait_Toph_tileset[] = INCBIN_U8("graphics/portrait/portrait_Toph_tileset.4bpp.fk");
+u8 __attribute__((aligned(4))) portrait_Aang_palette[] = INCBIN_U8("graphics/portrait/portrait_Aang_palette.agbpal");
+u8 __attribute__((aligned(4))) portrait_Aang_mouth[] = INCBIN_U8("graphics/portrait/portrait_Aang_mouth.4bpp");
+u8 __attribute__((aligned(4))) portrait_Aang_chibi[] = INCBIN_U8("graphics/portrait/portrait_Aang_chibi.4bpp.lz");
+u8 __attribute__((aligned(4))) portrait_Aang_tileset[] = INCBIN_U8("graphics/portrait/portrait_Aang_tileset.4bpp.fk");

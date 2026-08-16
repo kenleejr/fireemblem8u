@@ -1458,7 +1458,7 @@ extern short battle_terrain_yama1_pal_3[];
 extern short battle_terrain_takaiyama1_pal_3[];
 extern short battle_terrain_mizuiumi1_pal_3[];
 
-/* Character-specific battle assets for Nick, Kreb, Ashen, and Toph. */
+/* Character-specific battle assets for Nick, Kreb, Ashen, Toph, and Aang. */
 extern char banim_merm_sw1_sheet_0;
 extern char banim_merm_sw1_sheet_1;
 extern char banim_merm_sw1_sheet_2;
@@ -1499,9 +1499,22 @@ extern int banim_earth_at1_modes_bin;
 extern char banim_earth_at1_motion_o;
 extern char banim_earth_at1_oam_r_bin;
 extern char banim_earth_at1_oam_l_bin;
+extern char banim_air_at1_sheet_0;
+extern char banim_air_at1_sheet_1;
+extern char banim_air_at1_sheet_2;
+extern char banim_air_at1_sheet_3;
+extern char banim_air_at1_sheet_4;
+extern char banim_air_at1_sheet_5;
+extern char banim_air_at1_sheet_6;
+extern char banim_air_at1_sheet_7;
+extern int banim_air_at1_modes_bin;
+extern char banim_air_at1_motion_o;
+extern char banim_air_at1_oam_r_bin;
+extern char banim_air_at1_oam_l_bin;
 
 extern char banim_pal_nick[];
 extern char banim_pal_cody[];
 extern char banim_pal_kreb[];
 extern char banim_pal_ashen[];
 extern char banim_pal_toph[];
+extern char banim_pal_aang[];

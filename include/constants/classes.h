@@ -124,7 +124,7 @@ enum {
     CLASS_QUEEN_2             = 0x76,
     CLASS_ASHEN_KNIGHT        = 0x77,
     CLASS_EARTH_BENDER        = 0x78,
-    CLASS_TENT                = 0x79,
+    CLASS_AIR_BENDER          = 0x79,
     CLASS_PONTIFEX            = 0x7A,
     CLASS_FALLEN_PEER         = 0x7B,
     CLASS_CYCLOPS_2           = 0x7C,

@@ -91,6 +91,8 @@ test("keeps the simulator-first palette workflow and FE8-safe local connection",
   assert.match(motionParser, /attack_close_critical/);
   assert.match(banim, /Earth Bender/);
   assert.match(banim, /Earth Bender · Stomp & Spin Rock Kick/);
+  assert.match(banim, /Air Bender/);
+  assert.match(banim, /Air Bender · Air Spiral/);
   assert.match(simulator, /drawSimulationFrame/);
   assert.match(simulator, /drawBattleSimulation/);
   assert.match(simulator, /FE8_BATTLE_ANCHORS/);

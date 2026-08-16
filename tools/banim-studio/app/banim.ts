@@ -77,6 +77,7 @@ const CLASS_NAMES: Record<string, string> = {
   mf: "Manakete",
   ashen: "Ashen Knight",
   earth: "Earth Bender",
+  air: "Air Bender",
 };
 
 const WEAPON_NAMES: Record<string, string> = {
@@ -96,6 +97,7 @@ const WEAPON_NAMES: Record<string, string> = {
 
 export function friendlyAnimationName(prefix: string) {
   if (prefix === "banim_earth_at1") return "Earth Bender · Stomp & Spin Rock Kick";
+  if (prefix === "banim_air_at1") return "Air Bender · Air Spiral";
   const clean = prefix.replace(/^banim_/, "");
   const tokens = clean.split("_");
   const classIndex = tokens.findIndex((token) => token in CLASS_NAMES);

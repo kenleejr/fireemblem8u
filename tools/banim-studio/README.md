@@ -44,6 +44,8 @@ an exact stock Mercenary starting point, and **Ashen Knight · Sword**, which
 uses Ashen's own named key-pose motion rather than an existing class timeline.
 It also includes the standalone **Earth Bender · Stomp & Spin Rock Kick**
 prototype: sixteen drawings with independent stone flight and shatter frames.
+The standalone **Air Bender · Air Spiral** animation uses the same fixed-anchor
+compiler and appears beside Earth Bender for close-range timing and contact QA.
 
 Sprite shapes, poses, timing, and transparency are revised through the source
 asset/compiler workflow and then reviewed here. See

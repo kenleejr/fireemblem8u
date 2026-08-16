@@ -40323,3 +40323,24 @@ Rock Kick[X]
 ## MSG_D5E
 Stomps up a boulder, then kicks it at[LF]
 an enemy. Physical; range 1-2.[X]
+
+## MSG_D5F
+Aang[X]
+
+## MSG_D60
+The last Air Nomad, a joyful master of[LF]
+movement who carries a heavy destiny.[X]
+
+## MSG_D61
+Air Bender[X]
+
+## MSG_D62
+An elusive martial artist who shapes[LF]
+wind through swift circular motion.[X]
+
+## MSG_D63
+Air Spiral[X]
+
+## MSG_D64
+Whips up a vortex, then launches an[LF]
+enemy skyward. Physical; range 1.[X]

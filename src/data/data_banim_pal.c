@@ -117,3 +117,4 @@ u8 __attribute__((aligned(4))) banim_pal_cody[] = INCBIN_U8("graphics/banim/char
 u8 __attribute__((aligned(4))) banim_pal_kreb[] = INCBIN_U8("graphics/banim/character_palette/banim_pal_kreb.agbpal.lz");
 u8 __attribute__((aligned(4))) banim_pal_ashen[] = INCBIN_U8("graphics/banim/character_palette/banim_pal_ashen.agbpal.lz");
 u8 __attribute__((aligned(4))) banim_pal_toph[] = INCBIN_U8("graphics/banim/character_palette/banim_pal_toph.agbpal.lz");
+u8 __attribute__((aligned(4))) banim_pal_aang[] = INCBIN_U8("graphics/banim/character_palette/banim_pal_aang.agbpal.lz");

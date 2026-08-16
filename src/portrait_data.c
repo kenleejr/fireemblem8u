@@ -182,4 +182,5 @@ struct FaceData CONST_DATA portrait_data[] =
 	{portrait_Kreb_tileset, portrait_Kreb_chibi, portrait_Kreb_palette, portrait_Kreb_mouth, 0, 4, 5, 4, 3, FACE_BLINK_NORMAL}, // 174
 	{portrait_Ashen_tileset, portrait_Ashen_chibi, portrait_Ashen_palette, portrait_Ashen_mouth, 0, 4, 5, 4, 3, FACE_BLINK_NORMAL}, // 175
 	{portrait_Toph_tileset, portrait_Toph_chibi, portrait_Toph_palette, portrait_Toph_mouth, 0, 4, 5, 4, 3, FACE_BLINK_NORMAL}, // 176
+	{portrait_Aang_tileset, portrait_Aang_chibi, portrait_Aang_palette, portrait_Aang_mouth, 0, 4, 5, 4, 3, FACE_BLINK_NORMAL}, // 177
 };

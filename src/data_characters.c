@@ -1607,27 +1607,38 @@ CONST_DATA struct CharacterData gCharacterData[] = {
         .growthRes = 20,
         .growthLck = 40,
     },
-    [0x32 - 1] = {
-        .nameTextId = 0x267,
-        .number = 0x32,
-        .defaultClass = CLASS_BRIGAND,
+    [CHARACTER_AANG - 1] = {
+        .nameTextId = 0xD5F,
+        .descTextId = 0xD60,
+        .number = CHARACTER_AANG,
+        .defaultClass = CLASS_AIR_BENDER,
+        .portraitId = 0xB2,
+        .affinity = UNIT_AFFIN_LIGHT,
+        .sort_order = 0x35,
+        .baseLevel = 1,
 
-        .baseHP  = 0,
-        .basePow = 0,
-        .baseSkl = 0,
-        .baseSpd = 0,
-        .baseDef = 0,
-        .baseRes = 0,
-        .baseLck = 0,
+        // Personal bases are offsets added to the Air Bender class bases.
+        .baseHP  = 2, // 20 total
+        .basePow = 1, // 6 total
+        .baseSkl = 1, // 8 total
+        .baseSpd = 2, // 11 total
+        .baseDef = 0, // 3 total
+        .baseRes = 0, // 5 total
+        .baseLck = 6,
         .baseCon = 0,
 
-        .growthHP  = 85,
-        .growthPow = 50,
-        .growthSkl = 10,
-        .growthSpd = 10,
-        .growthDef = 10,
-        .growthRes = 15,
-        .growthLck = 30,
+        // Air Spiral uses the sword damage/rank channel internally.
+        .baseRanks = {
+            [ITYPE_SWORD] = WPN_EXP_D,
+        },
+
+        .growthHP  = 70,
+        .growthPow = 40,
+        .growthSkl = 60,
+        .growthSpd = 75,
+        .growthDef = 20,
+        .growthRes = 45,
+        .growthLck = 65,
     },
     [0x33 - 1] = {
         .nameTextId = 0x267,

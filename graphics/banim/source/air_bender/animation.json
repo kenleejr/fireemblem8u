@@ -1,0 +1,39 @@
+{
+  "name": "Air Bender · Air Spiral",
+  "poses": [
+    "idle",
+    "crouch",
+    "sweep_low",
+    "orbit_rise",
+    "spin_start",
+    "spin_back",
+    "spin_chamber",
+    "vortex_full",
+    "vortex_peak",
+    "release",
+    "follow_through",
+    "spin_finish",
+    "gust_far",
+    "impact",
+    "settle",
+    "recover"
+  ],
+  "normal_attack": [
+    {"id": "idle", "pose": "idle", "ticks": 5, "note": "Grounded ready stance"},
+    {"id": "crouch", "pose": "crouch", "ticks": 5, "note": "Compress into the coil"},
+    {"id": "sweep_low", "pose": "sweep_low", "ticks": 4, "note": "Start the ankle spiral"},
+    {"id": "orbit_rise", "pose": "orbit_rise", "ticks": 4, "note": "Lift the air to waist height"},
+    {"id": "spin_start", "pose": "spin_start", "ticks": 3, "note": "Plant and turn"},
+    {"id": "spin_back", "pose": "spin_back", "ticks": 3, "note": "Rotate through the back pose"},
+    {"id": "spin_chamber", "pose": "spin_chamber", "ticks": 4, "note": "Widen the vortex"},
+    {"id": "vortex_full", "pose": "vortex_full", "ticks": 6, "note": "Full readable Air Spiral"},
+    {"id": "vortex_peak", "pose": "vortex_peak", "ticks": 5, "note": "Narrow the spiral upward"},
+    {"id": "release", "pose": "release", "ticks": 4, "note": "Palm-thrust release"},
+    {"id": "follow_through", "pose": "follow_through", "ticks": 3, "note": "Compressed gust leaves the hands"},
+    {"id": "gust_far", "pose": "gust_far", "ticks": 3, "note": "Gust reaches the enemy"},
+    {"id": "impact", "pose": "impact", "ticks": 6, "note": "Upward air-column contact"},
+    {"id": "spin_finish", "pose": "spin_finish", "ticks": 3, "note": "Finish the turn"},
+    {"id": "settle", "pose": "settle", "ticks": 5, "note": "Air falls away"},
+    {"id": "recover", "pose": "recover", "ticks": 6, "note": "Return to guard"}
+  ]
+}

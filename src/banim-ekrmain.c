@@ -183,6 +183,15 @@ static struct BattleAnim sBanimEarthBender = {
     &banim_bram_sw1_agbpal,
 };
 
+static struct BattleAnim sBanimAirBender = {
+    "air",
+    &banim_air_at1_modes_bin,
+    &banim_air_at1_motion_o,
+    &banim_air_at1_oam_r_bin,
+    &banim_air_at1_oam_l_bin,
+    &banim_bram_sw1_agbpal,
+};
+
 static struct BattleUnit * GetBattleUnitForPosition(int pos)
 {
     if (pos == EKR_POS_L)
@@ -206,6 +215,9 @@ static struct BattleAnim * GetCustomBattleAnimation(int bid, int pos)
 
     if (bu->unit.pCharacterData->number == CHARACTER_TOPH)
         return &sBanimEarthBender;
+
+    if (bu->unit.pCharacterData->number == CHARACTER_AANG)
+        return &sBanimAirBender;
 
     return &banim_data[bid];
 }

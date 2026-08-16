@@ -1,0 +1,20 @@
+Built-in ImageGen style-transfer mode.
+References:
+- graphics/unit_icon/source/aang_map_sprite_reference.png (character identity)
+- a nearest-neighbor comparison of vanilla FE8 Mage, Monk, Pupil, Eirika
+  Lord, Fighter, and Mercenary wait frames (map-icon style)
+
+Create a high-resolution 4-column by 3-row source sheet for FE8 map-sprite
+reduction. Redraw Aang as an Air Bender class icon rather than a tiny portrait
+character: a broad, readable orange/yellow silhouette, oversized hands and feet,
+compact child height, modest head size, and strong dark outline. Columns are
+front, left, right, and back. Row 1 is a grounded airbending guard. Rows 2 and
+3 are distinct selected beats with torso twists, sweeping arms, and short pale
+blue air crescents. Side and back poses use martial stepping stances rather
+than an ordinary walk.
+
+Use one identical actor scale and ground line across all cells. Preserve the
+bald head and blue arrow. Use a perfectly flat #00ff00 chroma background with
+no grid, labels, shadows, floor, texture, weapons, watermark, cropping, or
+extra figures. Author chunky, simplified pixel clusters that remain legible at
+16x16 and 32x32 instead of narrow limbs or detailed anime anatomy.

@@ -64,6 +64,9 @@ CONST_DATA u8 gAnimCharaPalConfig[0x100][7] = {
     [CHARACTER_TOPH - 1] = {
         [1] = CLASS_EARTH_BENDER,
     },
+    [CHARACTER_AANG - 1] = {
+        [1] = CLASS_AIR_BENDER,
+    },
     [CHARACTER_EIRIKA - 1] = {
         [1] = CLASS_EIRIKA_LORD,
         [3] = CLASS_EIRIKA_MASTER_LORD
@@ -349,6 +352,9 @@ CONST_DATA u8 gAnimCharaPalConfigUnused[0x100][7] = {0};
     },
     [CHARACTER_TOPH - 1] = {
         [1] = 0x71,
+    },
+    [CHARACTER_AANG - 1] = {
+        [1] = 0x72,
     },
     [CHARACTER_EIRIKA - 1] = {
         [1] = 0,

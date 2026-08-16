@@ -238,6 +238,19 @@ CONST_DATA struct UnitDefinition UnitDef_Event_Ch1Ally[] = {
             ITEM_VULNERARY,
         },
     },
+    {
+        .charIndex = CHARACTER_AANG,
+        .classIndex = CLASS_AIR_BENDER,
+        .leaderCharIndex = CHARACTER_EIRIKA,
+        .allegiance = FACTION_ID_BLUE,
+        .level = 1,
+        .xPosition = 10,
+        .yPosition = 8,
+        .items = {
+            ITEM_AIR_SPIRAL,
+            ITEM_VULNERARY,
+        },
+    },
     { 0 },
 };
 

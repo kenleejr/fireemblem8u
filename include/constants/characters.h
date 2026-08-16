@@ -53,6 +53,7 @@ enum {
     CHARACTER_KREB         = 0x2F,
     CHARACTER_ASHEN        = 0x30,
     CHARACTER_TOPH         = 0x31,
+    CHARACTER_AANG         = 0x32,
 
     // Summoned Characters
     CHARACTER_SUMMON_LYON  = 0x3B,

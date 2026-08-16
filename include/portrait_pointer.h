@@ -500,3 +500,7 @@ extern unsigned short portrait_Toph_palette[];
 extern unsigned char portrait_Toph_mouth[];
 extern unsigned char portrait_Toph_chibi[];
 extern unsigned char portrait_Toph_tileset[];
+extern unsigned short portrait_Aang_palette[];
+extern unsigned char portrait_Aang_mouth[];
+extern unsigned char portrait_Aang_chibi[];
+extern unsigned char portrait_Aang_tileset[];

@@ -1,0 +1,13 @@
+Built-in ImageGen precise-object-edit mode.
+
+Images 1 are the existing 2x2 Air Spiral chroma sheets and Image 2 is the
+fourth sheet, whose bottom-right recovery pose is the approved anatomy
+reference. In each of the first two sheets, redraw only Aang's head about
+15-18 percent smaller so its ratio matches that recovery pose. Reconnect the
+neck and collar cleanly while preserving every body pose, limb, facial
+direction, air effect, costume color, outline, cell position, and the perfectly
+flat #ff00ff background. Keep exactly four unlabeled poses per sheet.
+
+The native compiler reuses the recovery guard as the opening idle, retains the
+established action scale, and fixes upright tail poses to Aang's 38-pixel
+child-sized target.

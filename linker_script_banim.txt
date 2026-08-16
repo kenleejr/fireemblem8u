@@ -1509,3 +1509,15 @@ banim/banim_earth_at1_oam_l.bin.lz
 banim/banim_earth_at1_oam_r.bin.lz
 banim/banim_earth_at1_motion.o|.data.script>lz
 banim/banim_earth_at1_modes.bin
+graphics/banim/banim_air_at1_sheet_0.4bpp.lz
+graphics/banim/banim_air_at1_sheet_1.4bpp.lz
+graphics/banim/banim_air_at1_sheet_2.4bpp.lz
+graphics/banim/banim_air_at1_sheet_3.4bpp.lz
+graphics/banim/banim_air_at1_sheet_4.4bpp.lz
+graphics/banim/banim_air_at1_sheet_5.4bpp.lz
+graphics/banim/banim_air_at1_sheet_6.4bpp.lz
+graphics/banim/banim_air_at1_sheet_7.4bpp.lz
+banim/banim_air_at1_oam_l.bin.lz
+banim/banim_air_at1_oam_r.bin.lz
+banim/banim_air_at1_motion.o|.data.script>lz
+banim/banim_air_at1_modes.bin

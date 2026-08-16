@@ -128,5 +128,12 @@ standing frames and fifteen directional movement frames with:
 ./.deps/venv/bin/python scripts/build_toph_map_sprite.py
 ```
 
+The three standing frames now communicate the Earth Bender class rather than
+an ordinary walk cycle: grounded guard, raised-knee stomp preparation, and a
+low impact pose with rock chips. Actor-only scaling keeps Toph full-sized when
+the impact effect widens the source silhouette. Both her green tunic and cream
+trousers route through the blue-faction ramp, leaving skin and earth accents
+distinct while making her allegiance readable at map scale.
+
 Chapter 1 loads her as a permanent blue level-1 unit beside Nick, Cody, and
 Kreb at `(10, 9)`, equipped with Rock Kick and a Vulnerary.
